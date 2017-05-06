@@ -1,1 +1,1 @@
-Helloworld.
+This is the monthly news center of this git.
